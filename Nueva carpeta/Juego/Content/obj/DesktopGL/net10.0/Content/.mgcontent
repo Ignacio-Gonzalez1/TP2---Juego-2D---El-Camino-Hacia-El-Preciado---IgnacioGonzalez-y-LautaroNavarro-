@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>C:/Users/ignac/Pictures/Nueva carpeta/Juego/Content/images/Atlas de fondos de cueva.png</File>
+    <File>C:/Users/ignac/Pictures/Nueva carpeta/Juego/Content/images/AtlasCofre.png</File>
+    <File>C:/Users/ignac/Pictures/Nueva carpeta/Juego/Content/images/AtlasMoviPer.png</File>
+    <File>C:/Users/ignac/Pictures/Nueva carpeta/Juego/Content/images/AtlasPisosCueva.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File>images/AtlasFondosCueva.png</File>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>

@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas>
+    <Texture>images/AtlasMoviPer</Texture>
+    <Regions>
+          <Region name="ProtaQuietoIzq" x="0" y="0" width="512" height="512" />
+          <Region name="ProtaQuietoDer" x="512" y="0" width="512" height="512" />
+          <Region name="ProtaMostrar" x="1024" y="0" width="512" height="512" />
+          <Region name="ProtaMoviDer-1" x="1536" y="0" width="512" height="512" />
+          <Region name="ProtaMoviDer-2" x="2048" y="0" width="512" height="512" />
+          <Region name="ProtaMoviDer-3" x="2560" y="0" width="512" height="512" />
+          <Region name="ProtaMoviDer-4" x="3072" y="0" width="512" height="512" />
+          <Region name="ProtaMoviDer-5" x="3584" y="0" width="512" height="512" />
+          <Region name="ProtaMoviDer-6" x="0" y="512" width="512" height="512" />
+          <Region name="ProtaMoviDer-7" x="512" y="512" width="512" height="512" />
+          <Region name="ProtaMoviDer-8" x="1024" y="512" width="512" height="512" />
+          <Region name="ProtaMoviIzq-1" x="1536" y="512" width="512" height="512" />
+          <Region name="ProtaMoviIzq-2" x="2048" y="512" width="512" height="512" />
+          <Region name="ProtaMoviIzq-3" x="2560" y="512" width="512" height="512" />
+          <Region name="ProtaMoviIzq-4" x="3072" y="512" width="512" height="512" />
+          <Region name="ProtaMoviIzq-5" x="3584" y="512" width="512" height="512" />
+          <Region name="ProtaMoviIzq-6" x="0" y="1024" width="512" height="512" />
+          <Region name="ProtaMoviIzq-7" x="512" y="1024" width="512" height="512" />
+          <Region name="ProtaMoviIzq-8" x="1024" y="1024" width="512" height="512" />
+          <Region name="PicarDer-1" x="1536" y="1024" width="512" height="512" />
+          <Region name="PicarDer-2" x="2048" y="1024" width="512" height="512" />
+          <Region name="PicarDer-3" x="2560" y="1024" width="512" height="512" />
+          <Region name="PicarDer-4" x="3072" y="1024" width="512" height="512" />
+          <Region name="PicarIzq-1" x="3584" y="1024" width="512" height="512" />
+          <Region name="PicarIzq-2" x="0" y="1536" width="512" height="512" />
+          <Region name="PicarIzq-3" x="512" y="1536" width="512" height="512" />
+          <Region name="PicarIzq-4" x="1024" y="1536" width="512" height="512" />
+    </Regions>
+    <Animations>
+        <Animation name="Prota-MoviDer" delay="200">
+            <Frame region="ProtaMoviDer-1" />
+            <Frame region="ProtaMoviDer-2" />
+            <Frame region="ProtaMoviDer-3" />
+            <Frame region="ProtaMoviDer-4" />
+            <Frame region="ProtaMoviDer-5" />
+            <Frame region="ProtaMoviDer-6" />
+            <Frame region="ProtaMoviDer-7" />
+            <Frame region="ProtaMoviDer-8" />
+        </Animation>
+        <Animation name="Prota-MoviIzq" delay="200">
+            <Frame region="ProtaMoviIzq-1" />
+            <Frame region="ProtaMoviIzq-2" />
+            <Frame region="ProtaMoviIzq-3" />
+            <Frame region="ProtaMoviIzq-4" />
+            <Frame region="ProtaMoviIzq-5" />
+            <Frame region="ProtaMoviIzq-6" />
+            <Frame region="ProtaMoviIzq-7" />
+            <Frame region="ProtaMoviIzq-8" />
+        </Animation>
+        <Animation name="Prota-PicarDer" delay="200">
+            <Frame region="PicarDer-1" />
+            <Frame region="PicarDer-2" />
+            <Frame region="PicarDer-3" />
+            <Frame region="PicarDer-4" />
+        </Animation>
+        <Animation name="Prota-PicarIzq" delay="200">
+            <Frame region="PicarIzq-1" />
+            <Frame region="PicarIzq-2" />
+            <Frame region="PicarIzq-3" />
+            <Frame region="PicarIzq-4" />
+        </Animation>
+    </Animations>
+</TextureAtlas>
