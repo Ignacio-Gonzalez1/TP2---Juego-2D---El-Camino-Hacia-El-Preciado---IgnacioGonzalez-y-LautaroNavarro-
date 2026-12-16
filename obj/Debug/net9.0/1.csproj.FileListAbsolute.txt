@@ -1,0 +1,181 @@
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\1.exe
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\1.deps.json
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\1.runtimeconfig.json
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\1.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\1.pdb
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\MonoGame.Framework.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\NVorbis.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\runtimes\android-arm\native\libopenal.so
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\runtimes\android-arm64\native\libopenal.so
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\runtimes\android-x64\native\libopenal.so
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\runtimes\android-x86\native\libopenal.so
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\runtimes\ios-arm64\native\libopenal.a
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\runtimes\iossimulator-arm64\native\libopenal.a
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\runtimes\iossimulator-x64\native\libopenal.a
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\runtimes\linux-arm64\native\libopenal.so
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\runtimes\linux-x64\native\libopenal.so
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\runtimes\osx\native\libopenal.dylib
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\runtimes\win-arm64\native\openal.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\runtimes\win-x64\native\openal.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\runtimes\linux-arm64\native\libSDL2-2.0.so.0
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\runtimes\win-arm64\native\SDL2.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\bin\Debug\net9.0\runtimes\win-x64\native\SDL2.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\obj\Debug\net9.0\mgcb.tool.restore
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\obj\Debug\net9.0\1.csproj.AssemblyReference.cache
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\obj\Debug\net9.0\1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\obj\Debug\net9.0\1.AssemblyInfoInputs.cache
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\obj\Debug\net9.0\1.AssemblyInfo.cs
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\obj\Debug\net9.0\1.csproj.CoreCompileInputs.cache
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\obj\Debug\net9.0\1.sourcelink.json
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\obj\Debug\net9.0\1.csproj.Up2Date
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\obj\Debug\net9.0\1.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\obj\Debug\net9.0\refint\1.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\obj\Debug\net9.0\1.pdb
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\obj\Debug\net9.0\1.genruntimeconfig.cache
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\1\obj\Debug\net9.0\ref\1.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\1.exe
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\1.deps.json
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\1.runtimeconfig.json
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\1.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\1.pdb
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\MonoGame.Framework.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\NVorbis.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\runtimes\android-arm\native\libopenal.so
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\runtimes\android-arm64\native\libopenal.so
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\runtimes\android-x64\native\libopenal.so
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\runtimes\android-x86\native\libopenal.so
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\runtimes\ios-arm64\native\libopenal.a
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\runtimes\iossimulator-arm64\native\libopenal.a
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\runtimes\iossimulator-x64\native\libopenal.a
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\runtimes\linux-arm64\native\libopenal.so
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\runtimes\linux-x64\native\libopenal.so
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\runtimes\osx\native\libopenal.dylib
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\runtimes\win-arm64\native\openal.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\runtimes\win-x64\native\openal.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\runtimes\linux-arm64\native\libSDL2-2.0.so.0
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\runtimes\win-arm64\native\SDL2.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\runtimes\win-x64\native\SDL2.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\obj\Debug\net9.0\1.csproj.AssemblyReference.cache
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\obj\Debug\net9.0\1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\obj\Debug\net9.0\1.AssemblyInfoInputs.cache
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\obj\Debug\net9.0\1.AssemblyInfo.cs
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\obj\Debug\net9.0\1.csproj.CoreCompileInputs.cache
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\obj\Debug\net9.0\1.sourcelink.json
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\obj\Debug\net9.0\1.csproj.Up2Date
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\obj\Debug\net9.0\1.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\obj\Debug\net9.0\refint\1.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\obj\Debug\net9.0\1.pdb
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\obj\Debug\net9.0\1.genruntimeconfig.cache
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\obj\Debug\net9.0\ref\1.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\cave.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\house.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\npc_migue_idle.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\npc_migue_talk.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\pinchito_1.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\pinchito_2.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\pinchito_3.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\pinchito_4.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\menu_background.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\title.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\fuente.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\bosque.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\cielo.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\jugador_camina_derecha.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\jugador_camina_izquierda.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\jugador_golpe.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\jugador_lanzar.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\jugador_quieto_derecha.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\jugador_quieto_izquierda.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\jugador_quieto_pico.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\montana_1.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\montana_2.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\nube.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\pastito.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\sol.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\suelo_pasto.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\suelo_profundo.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\suelo_tierra.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\ulti_lucecita.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\derrota.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\victoria.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\fondo_de_la_cueva3.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\PiedraCubreCofre.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\PisosDeCueva1.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\PisosDeCueva2.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia\bin\Debug\net9.0\Assets\PisosDeCueva3.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\bosque.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\cave.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\cielo.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\derrota.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\fondo_de_la_cueva3.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\fuente.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\house.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\jugador_camina_derecha.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\jugador_camina_izquierda.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\jugador_golpe.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\jugador_lanzar.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\jugador_quieto_derecha.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\jugador_quieto_izquierda.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\jugador_quieto_pico.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\menu_background.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\montana_1.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\montana_2.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\npc_migue_idle.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\npc_migue_talk.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\nube.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\pastito.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\PiedraCubreCofre.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\pinchito_1.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\pinchito_2.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\pinchito_3.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\pinchito_4.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\PisosDeCueva1.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\PisosDeCueva2.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\PisosDeCueva3.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\sol.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\suelo_pasto.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\suelo_profundo.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\suelo_tierra.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\title.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\ulti_lucecita.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\Assets\victoria.png
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\1.exe
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\1.deps.json
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\1.runtimeconfig.json
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\1.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\1.pdb
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\MonoGame.Framework.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\NVorbis.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\runtimes\android-arm\native\libopenal.so
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\runtimes\android-arm64\native\libopenal.so
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\runtimes\android-x64\native\libopenal.so
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\runtimes\android-x86\native\libopenal.so
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\runtimes\ios-arm64\native\libopenal.a
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\runtimes\iossimulator-arm64\native\libopenal.a
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\runtimes\iossimulator-x64\native\libopenal.a
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\runtimes\linux-arm64\native\libopenal.so
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\runtimes\linux-x64\native\libopenal.so
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\runtimes\osx\native\libopenal.dylib
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\runtimes\win-arm64\native\openal.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\runtimes\win-x64\native\openal.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\runtimes\linux-arm64\native\libSDL2-2.0.so.0
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\runtimes\win-arm64\native\SDL2.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\bin\Debug\net9.0\runtimes\win-x64\native\SDL2.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\obj\Debug\net9.0\1.csproj.AssemblyReference.cache
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\obj\Debug\net9.0\1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\obj\Debug\net9.0\1.AssemblyInfoInputs.cache
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\obj\Debug\net9.0\1.AssemblyInfo.cs
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\obj\Debug\net9.0\1.csproj.CoreCompileInputs.cache
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\obj\Debug\net9.0\1.sourcelink.json
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\obj\Debug\net9.0\1.csproj.Up2Date
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\obj\Debug\net9.0\1.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\obj\Debug\net9.0\refint\1.dll
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\obj\Debug\net9.0\1.pdb
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\obj\Debug\net9.0\1.genruntimeconfig.cache
+C:\Users\Lautaro LG\OneDrive\Escritorio\Colegio\POO\TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro-\obj\Debug\net9.0\ref\1.dll

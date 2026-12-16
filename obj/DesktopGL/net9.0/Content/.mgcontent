@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>C:/Users/Lautaro LG/OneDrive/Escritorio/Colegio/POO/TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia/Font.spritefont</File>
+    <File>C:/Users/Lautaro LG/OneDrive/Escritorio/Colegio/POO/TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia/cave.png</File>
+    <File>C:/Users/Lautaro LG/OneDrive/Escritorio/Colegio/POO/TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia/house.png</File>
+    <File>C:/Users/Lautaro LG/OneDrive/Escritorio/Colegio/POO/TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia/hud_pick.png</File>
+    <File>C:/Users/Lautaro LG/OneDrive/Escritorio/Colegio/POO/TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia/hud_pinchito.png</File>
+    <File>C:/Users/Lautaro LG/OneDrive/Escritorio/Colegio/POO/TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia/hud_ult.png</File>
+    <File>C:/Users/Lautaro LG/OneDrive/Escritorio/Colegio/POO/TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia/npc_migue_idle.png</File>
+    <File>C:/Users/Lautaro LG/OneDrive/Escritorio/Colegio/POO/TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia/npc_migue_talk.png</File>
+    <File>C:/Users/Lautaro LG/OneDrive/Escritorio/Colegio/POO/TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia/pinchito_1.png</File>
+    <File>C:/Users/Lautaro LG/OneDrive/Escritorio/Colegio/POO/TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia/pinchito_2.png</File>
+    <File>C:/Users/Lautaro LG/OneDrive/Escritorio/Colegio/POO/TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia/pinchito_3.png</File>
+    <File>C:/Users/Lautaro LG/OneDrive/Escritorio/Colegio/POO/TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia/pinchito_4.png</File>
+    <File>C:/Users/Lautaro LG/OneDrive/Escritorio/Colegio/POO/TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia/player_cast.png</File>
+    <File>C:/Users/Lautaro LG/OneDrive/Escritorio/Colegio/POO/TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia/player_idle_left.png</File>
+    <File>C:/Users/Lautaro LG/OneDrive/Escritorio/Colegio/POO/TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia/player_idle_pick.png</File>
+    <File>C:/Users/Lautaro LG/OneDrive/Escritorio/Colegio/POO/TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia/player_idle_right.png</File>
+    <File>C:/Users/Lautaro LG/OneDrive/Escritorio/Colegio/POO/TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia/player_jump_left.png</File>
+    <File>C:/Users/Lautaro LG/OneDrive/Escritorio/Colegio/POO/TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia/player_jump_right.png</File>
+    <File>C:/Users/Lautaro LG/OneDrive/Escritorio/Colegio/POO/TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia/player_melee.png</File>
+    <File>C:/Users/Lautaro LG/OneDrive/Escritorio/Colegio/POO/TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia/player_walk_left.png</File>
+    <File>C:/Users/Lautaro LG/OneDrive/Escritorio/Colegio/POO/TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia/player_walk_right.png</File>
+    <File>C:/Users/Lautaro LG/OneDrive/Escritorio/Colegio/POO/TP2---Juego-2D---El-Camino-Hacia-El-Preciado---IgnacioGonzalez-y-LautaroNavarro- - copia/ult_lucecita.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>

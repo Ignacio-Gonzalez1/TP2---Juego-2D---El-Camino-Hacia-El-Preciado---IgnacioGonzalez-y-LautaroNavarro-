@@ -1,7 +1,0 @@
-Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
-"C:/Users/ignac/Pictures/Nueva carpeta/Juego/Content/images/Atlas de fondos de cueva.png","C:/Users/ignac/Pictures/Nueva carpeta/Juego/Content/bin/DesktopGL/Content/images/AtlasFondosCueva.xnb","TextureProcessor","Texture2DContent",126732,6291541,4.147301
-"C:/Users/ignac/Pictures/Nueva carpeta/Juego/Content/images/atlas-definition.xml","C:\Users\ignac\Pictures\Nueva carpeta\Juego\Content\bin\DesktopGL\Content\images/atlas-definition.xml","CopyItem","File",3857,3857,0.0576406
-"C:/Users/ignac/Pictures/Nueva carpeta/Juego/Content/images/AtlasCofre.png","C:/Users/ignac/Pictures/Nueva carpeta/Juego/Content/bin/DesktopGL/Content/images/AtlasCofre.xnb","TextureProcessor","Texture2DContent",1924,131157,0.0305479
-"C:/Users/ignac/Pictures/Nueva carpeta/Juego/Content/images/AtlasMoviPer.png","C:/Users/ignac/Pictures/Nueva carpeta/Juego/Content/bin/DesktopGL/Content/images/AtlasMoviPer.xnb","TextureProcessor","Texture2DContent",260684,33554517,1.9238162
-"C:/Users/ignac/Pictures/Nueva carpeta/Juego/Content/images/AtlasPisosCueva.png","C:/Users/ignac/Pictures/Nueva carpeta/Juego/Content/bin/DesktopGL/Content/images/AtlasPisosCueva.xnb","TextureProcessor","Texture2DContent",36835,589909,0.0522635
-"C:/Users/ignac/Pictures/Nueva carpeta/Juego/Content/images/tilemap-definition.xml","C:\Users\ignac\Pictures\Nueva carpeta\Juego\Content\bin\DesktopGL\Content\images/tilemap-definition.xml","CopyItem","File",17840,17840,0.0036665
